@@ -1,6 +1,6 @@
 spring:
   datasource:
-    url: ${SPRING_DATASOURCE_URL}
+    url: jdbc:mysql://mysql.railway.internal:3306/railway?useSSL=false
     username: root
     password: tyJFEnevCqlBuCxLHSZFsEzwrDhhGmcP
     driver-class-name: com.mysql.cj.jdbc.Driver
